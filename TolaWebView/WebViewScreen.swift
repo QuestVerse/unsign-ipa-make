@@ -2,7 +2,7 @@ import SwiftUI
 import WebKit
 
 struct WebViewScreen: UIViewRepresentable {
-    private let url = URL(string: "https://tola-api.com")!
+    private let url = URL(string: "https://vortex-stream.base44.app")!
 
     func makeUIView(context: Context) -> WKWebView {
         let configuration = WKWebViewConfiguration()
@@ -12,6 +12,7 @@ struct WebViewScreen: UIViewRepresentable {
         webView.scrollView.contentInsetAdjustmentBehavior = .never
         webView.allowsBackForwardNavigationGestures = true
         webView.load(URLRequest(url: url))
+
         return webView
     }
 
